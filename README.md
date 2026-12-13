@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**Himanshi-codes-cmd/Himanshi-codes-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+< Hi, I'm Himanshi! 👋
 
-Here are some ideas to get you started:
+🎓 B.Tech Computer Science Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Aspiring Software Developer
+
+About Me
+
+- Currently learning Python and DSA.
+- Exploring Web Development and AI/ML.
+- Interested in building practical software projects.
+- Improving my programming and problem-solving skills.
+
+Technical Skills
+- C
+- Python
+- HTML
+- CSS
+- JavaScript (Learning)
+- Data Structures and Algorithms (Learning)
+
+Goals
+
+- Build real-world projects.
+- Contribute to open-source projects.
+- Prepare for software development internships.
+
+Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/himanshi-sirohi-82885940a?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
+Thanks for visiting my profile! 
